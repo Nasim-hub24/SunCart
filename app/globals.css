@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "animate.css";
+
+@theme inline {
+  --color-cream: #F8F5EB;
+  --color-cream-soft: #FBF9F3;
+  --color-cream-deep: #EFEADC;
+  --color-forest: #173B35;
+  --color-forest-light: #214F47;
+  --color-forest-dark: #102B26;
+  --color-sunshine: #F5C451;
+  --color-sunshine-soft: #F9E3A6;
+  --color-coral: #E9A18A;
+  --color-coral-soft: #F4CEC2;
+  --color-ink: #26352E;
+  --color-ink-muted: #5C6B63;
+
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F8F5EB;
+}
+
+body {
+  background-color: #F8F5EB;
+  color: #26352E;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Playfair Display", Georgia, Cambria, serif;
+}
+
+/* Subtle editorial texture and hover transitions */
+.product-card-lift {
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 280ms ease;
+}
+
+.product-card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -24px rgba(23, 59, 53, 0.22);
+}
+
+.suncart-anim {
+  --animate-duration: 0.75s;
+}
+
+.suncart-anim-delay-1 {
+  animation-delay: 0.1s;
+}
+
+.suncart-anim-delay-2 {
+  animation-delay: 0.2s;
+}
+
+.suncart-anim-delay-3 {
+  animation-delay: 0.3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate__animated {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .product-card-lift,
+  .product-card-lift:hover {
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F5EB;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9C3B0;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #173B35;
+}

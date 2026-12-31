@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "name": "Classic UV Sunglasses",
+    "brand": "SunShade",
+    "price": 25,
+    "originalPrice": 50,
+    "rating": 4.8,
+    "stock": 14,
+    "description": "Handcrafted warm tortoiseshell acetate sunglasses fitted with dark amber polarized lenses and full UV400 protection. Designed with lightweight spring hinges for effortless all-day wear from morning coffee walks to sunset drives.",
+    "image": "/images/prod-uv-sunglasses.jpg",
+    "category": "Sunglasses",
+    "popular": true,
+    "isOnSale": true,
+    "highlights": [
+      "UV400 polarized amber lenses",
+      "Hand-polished bio-acetate frame",
+      "Includes linen travel pouch & cloth"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Summer Linen Shirt",
+    "brand": "Solara Linen",
+    "price": 35,
+    "originalPrice": 50,
+    "rating": 4.9,
+    "stock": 9,
+    "description": "Breezy relaxed-fit button-down tailored from 100% breathable European flax linen with natural coconut-shell buttons. Pre-washed for a lived-in coastal softness that stays cool through the warmest afternoons.",
+    "image": "/images/prod-linen-shirt.jpg",
+    "category": "Summer Fashion",
+    "popular": true,
+    "isOnSale": true,
+    "highlights": [
+      "100% European breathable flax linen",
+      "Relaxed collar & natural shell buttons",
+      "Garment-washed for soft drape"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "SPF 50 Sheer Sunscreen",
+    "brand": "DewDrop SPF",
+    "price": 18,
+    "originalPrice": 28,
+    "rating": 4.7,
+    "stock": 22,
+    "description": "Weightless broad-spectrum SPF 50 daily sunscreen that melts into skin with zero white cast and a luminous satin finish. Enriched with soothing aloe, niacinamide, and reef-conscious mineral filters.",
+    "image": "/images/prod-spf50.jpg",
+    "category": "Skincare",
+    "popular": true,
+    "isOnSale": true,
+    "highlights": [
+      "Broad-spectrum UVA/UVB SPF 50",
+      "Reef-conscious, fragrance-free formula",
+      "Zero white cast under sunlit wear"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Woven Beach Tote Bag",
+    "brand": "Tide & Woven",
+    "price": 22,
+    "originalPrice": 44,
+    "rating": 4.8,
+    "stock": 11,
+    "description": "Spacious artisanal raffia straw beach tote finished with reinforced deep-green vegan leather handles and an interior zip pocket. Holds your towel, SPF, book, and sunglasses with structured resort polish.",
+    "image": "/images/prod-beach-tote.jpg",
+    "category": "Beach Accessories",
+    "popular": true,
+    "isOnSale": true,
+    "highlights": [
+      "Handwoven natural raffia straw",
+      "Reinforced deep-green shoulder straps",
+      "Cotton lining with interior zip pocket"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Riviera Gold Aviators",
+    "brand": "SunShade",
+    "price": 42,
+    "originalPrice": 60,
+    "rating": 4.6,
+    "stock": 8,
+    "description": "Ultralight brushed-gold metal aviators paired with soft olive-sage gradient lenses. Adjustable silicone nose pads deliver a tailored fit that transitions effortlessly from beach club to city terrace.",
+    "image": "/images/prod-aviator-shades.jpg",
+    "category": "Sunglasses",
+    "popular": false,
+    "isOnSale": true,
+    "highlights": [
+      "Brushed stainless gold-tone wire frame",
+      "Anti-reflective sage-tinted lenses",
+      "Adjustable soft silicone nose pads"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Resort Beach Essentials Kit",
+    "brand": "Tide & Woven",
+    "price": 58,
+    "originalPrice": 78,
+    "rating": 4.9,
+    "stock": 5,
+    "description": "Our curated coastal getaway bundle combining an airy crochet market bag, breathable woven sun hat, golden nourishing dry oil, and travel SPF care—everything packed and ready for sunlit days by the water.",
+    "image": "/images/cat-beach.jpg",
+    "category": "Beach Accessories",
+    "popular": false,
+    "isOnSale": true,
+    "highlights": [
+      "Includes woven bag, hat & travel sun care",
+      "Curated for weekend resort escapes",
+      "Value savings compared to individual pieces"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Botanical After-Sun Mist",
+    "brand": "DewDrop SPF",
+    "price": 24,
+    "originalPrice": 24,
+    "rating": 4.5,
+    "stock": 16,
+    "description": "Cooling ultra-fine mist housed in frosted green glass, formulated with cucumber hydrosol, organic aloe vera, and prickly pear extract to calm and rehydrate sun-kissed skin instantly.",
+    "image": "/images/prod-aftersun.jpg",
+    "category": "Skincare",
+    "popular": false,
+    "isOnSale": false,
+    "highlights": [
+      "Cooling aloe & cucumber botanical blend",
+      "Ultra-fine brass atomizer spray",
+      "Dermatologist-tested for sensitive skin"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Palma Wide-Brim Sun Hat",
+    "brand": "Tide & Woven",
+    "price": 29,
+    "originalPrice": 40,
+    "rating": 4.8,
+    "stock": 3,
+    "description": "Sculptural braided straw sun hat offering UPF 50+ shade coverage, accented with a refined deep tropical green satin ribbon band and an internal sizing ribbon for windy coastal afternoons.",
+    "image": "/images/prod-sun-hat.jpg",
+    "category": "Beach Accessories",
+    "popular": false,
+    "isOnSale": true,
+    "highlights": [
+      "UPF 50+ wide-brim sun protection",
+      "Deep-green satin grosgrain ribbon",
+      "Packable crown with inner size tie"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Pearl Cat-Eye Sunglasses",
+    "brand": "SunShade",
+    "price": 38,
+    "originalPrice": 38,
+    "rating": 4.7,
+    "stock": 7,
+    "description": "Warm ivory pearl acetate frames shaped in a timeless softened cat-eye silhouette with smoky espresso polarized lenses. Subtle editorial drama designed for bright summer light.",
+    "image": "/images/prod-cateye-shades.jpg",
+    "category": "Sunglasses",
+    "popular": false,
+    "isOnSale": false,
+    "highlights": [
+      "Warm ivory sculpted acetate",
+      "Smoky espresso polarized UV400 lenses",
+      "Durable 5-barrel metal hinges"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Terracotta Linen Shorts",
+    "brand": "Solara Linen",
+    "price": 32,
+    "originalPrice": 46,
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Tailored high-rise drawstring shorts in sunlit soft coral terracotta. Cut with generous pockets and a relaxed leg opening for polished comfort on boardwalk strolls and beach lunches.",
+    "image": "/images/prod-coral-shorts.jpg",
+    "category": "Summer Fashion",
+    "popular": false,
+    "isOnSale": true,
+    "highlights": [
+      "Mid-weight stonewashed linen",
+      "Elasticated drawstring waist",
+      "Deep angled welt pockets"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Citrus Glow SPF Lip Oil",
+    "brand": "DewDrop SPF",
+    "price": 14,
+    "originalPrice": 14,
+    "rating": 4.8,
+    "stock": 0,
+    "description": "Nourishing botanical lip oil with SPF 30 protection, cold-pressed yuzu seed oil, and a sheer warm coral tint. Gives cushiony mirror shine without any sticky residue.",
+    "image": "/images/prod-lip-balm.jpg",
+    "category": "Skincare",
+    "popular": false,
+    "isOnSale": false,
+    "highlights": [
+      "Broad-spectrum SPF 30 lip care",
+      "Sheer coral tint with citrus essence",
+      "Enriched with squalane & jojoba oil"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Striped Turkish Beach Towel",
+    "brand": "Tide & Woven",
+    "price": 27,
+    "originalPrice": 54,
+    "rating": 4.9,
+    "stock": 18,
+    "description": "Generously sized hand-loomed organic cotton peshtemal towel woven in warm cream, deep tropical green, and sunshine yellow stripes. Sand-resistant, fast-drying, and finished with hand-knotted tassels.",
+    "image": "/images/prod-beach-towel.jpg",
+    "category": "Beach Accessories",
+    "popular": false,
+    "isOnSale": true,
+    "highlights": [
+      "100% long-staple organic Turkish cotton",
+      "Quick-drying & sand-resistant weave",
+      "Hand-knotted fringe detailing"
+    ]
+  }
+]
